@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>春泥小说网_免费在线阅读小说_原创网络文学平台</title>
+<meta name="description" content="春泥小说网是原创网络文学阅读平台，提供玄幻、都市、言情、悬疑等分类，支持免费在线阅读、书架收藏与作者投稿，让好故事扎根生长。">
+<meta name="keywords" content="春泥小说网,免费在线阅读,原创网络文学,玄幻小说,都市言情">
+<meta name="theme-color" content="#1f5f4b">
+<link rel="canonical" href="https://www.chunnixiaoshuo.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "春泥小说网",
+  "url": "https://www.chunnixiaoshuo.com/",
+  "inLanguage": "zh-CN",
+  "description": "春泥小说网原创网络文学平台，提供免费在线阅读、分类书架与作者投稿服务。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.chunnixiaoshuo.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "春泥小说网",
+  "url": "https://www.chunnixiaoshuo.com/",
+  "logo": "https://www.chunnixiaoshuo.com/logo.png",
+  "sameAs": [],
+  "description": "春泥小说网，站长与编辑团队深耕原创网络文学，专注连载、完本与征文赛事。"
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f4b;
+  --brand-dark:#14433a;
+  --brand-light:#e7f3ee;
+  --accent:#d98a3d;
+  --accent-soft:#fdf1e3;
+  --ink:#1d2b2a;
+  --ink-soft:#4f6360;
+  --line:#d8e5df;
+  --paper:#f7fbf9;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(20,67,58,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid rgba(217,138,61,.7);
+  outline-offset:2px;
+  border-radius:6px;
+}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.4rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:1.55rem;height:1.55rem;border-radius:50% 50% 50% 6px;
+  background:linear-gradient(135deg,var(--brand),#63a888);
+  box-shadow:0 4px 10px rgba(31,95,75,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.35rem .7rem;font-size:.9rem;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.4rem .7rem;border-radius:9px;color:var(--ink-soft);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a.is-active{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#eef7f2 0%,#fdf7ee 60%,#eaf1f8 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding:3.4rem 0 3.9rem;
+}
+.eyebrow{
+  display:inline-block;background:var(--white);border:1px solid var(--line);
+  color:var(--brand);border-radius:999px;padding:.2rem .9rem;font-size:.82rem;letter-spacing:.08em;
+}
+.hero h1{font-size:clamp(1.75rem,4.1vw,2.85rem);line-height:1.32;margin:.9rem 0 .8rem;color:var(--brand-dark)}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:var(--ink-soft);font-size:1.03rem;max-width:36rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.72rem 1.5rem;font-weight:600;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,95,75,.28)}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{background:var(--brand-light);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;background:#fff;
+}
+/* cards */
+.section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem;max-width:46rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:.2rem 0 .5rem;color:var(--brand-dark)}
+.section-head p{color:var(--ink-soft);margin:0}
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:0 2px 8px rgba(20,67,58,.05);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfdace}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.1rem .6rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-dark);margin-bottom:.5rem;
+}
+/* search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;margin-bottom:1.4rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;
+  background:var(--paper);color:var(--ink);
+}
+.search-box button{
+  border:none;border-radius:10px;background:var(--brand);color:#fff;padding:.55rem 1rem;font-weight:600;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .9rem;font-size:.88rem;
+  color:var(--ink-soft);transition:all .2s;
+}
+.chip:hover{background:var(--brand-light);color:var(--brand-dark)}
+.chip.is-active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.book-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.book-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.book-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.book-cover{aspect-ratio:16/9;overflow:hidden;background:#eef4f1}
+.book-cover img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.book-card:hover .book-cover img{transform:scale(1.06)}
+.book-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.book-body h3{margin:0;font-size:1.05rem}
+.book-body p{margin:0;color:var(--ink-soft);font-size:.92rem;flex:1}
+.book-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--ink-soft);flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .8rem;
+  font-size:.82rem;color:var(--ink-soft);transition:all .2s;
+}
+.mini-btn:hover{background:var(--brand-light);color:var(--brand-dark);border-color:#bfdace}
+.mini-btn.is-on{background:var(--accent-soft);border-color:#ecc79c;color:#8a5218}
+.like-btn.is-liked{background:#fdeaea;border-color:#f0bcbc;color:#b23a3a}
+.empty-tip{
+  display:none;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:2rem;text-align:center;color:var(--ink-soft);
+}
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:linear-gradient(120deg,var(--brand-dark),#2c7a62);color:#e9f5f0;
+  border-radius:22px;padding:2rem 1.6rem;box-shadow:var(--shadow);
+}
+.stats div{text-align:center}
+.stats strong{display:block;font-size:clamp(1.3rem,3vw,1.9rem);color:#fff;letter-spacing:.02em}
+.stats span{font-size:.88rem;opacity:.88}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;font-weight:600;color:var(--brand-dark);
+}
+.faq-q::after{content:"＋";color:var(--accent);font-weight:700}
+.faq-item.is-open .faq-q::after{content:"－"}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-soft);font-size:.95rem}
+.faq-item.is-open .faq-a{display:block}
+/* about / author */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.3rem 1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);
+}
+.timeline strong{display:block;color:var(--brand-dark)}
+.timeline span{font-size:.92rem;color:var(--ink-soft)}
+/* author modal & toast */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,45,38,.5);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:100;
+}
+.modal-mask.is-open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark)}
+.modal p{color:var(--ink-soft);font-size:.95rem}
+.modal-close{
+  margin-top:1rem;border:none;border-radius:999px;background:var(--brand);color:#fff;padding:.55rem 1.3rem;font-weight:600;
+}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.3rem;border-radius:999px;font-size:.9rem;
+  transition:opacity .25s,transform .25s;z-index:120;box-shadow:0 12px 30px rgba(20,67,58,.35);
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+/* footer */
+.site-footer{background:var(--brand-dark);color:#cfe4dc;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#bcd8cf}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+.site-footer a{color:#dceee7}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#9dc0b4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(20,67,58,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.is-show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .book-list{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 3rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{flex-basis:100%;display:none;margin-left:0}
+  .main-nav.is-open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.4rem 0}
+  .grid-3,.grid-2,.stats{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr);gap:1.2rem}
+  .book-list{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .section{padding:2.3rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">春泥小说网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 目录</button>
+    <nav class="main-nav" id="mainNav" aria-label="站点主导航">
+      <ul>
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#library">书库精选</a></li>
+        <li><a href="#rank">连载更新</a></li>
+        <li><a href="#story">平台故事</a></li>
+        <li><a href="#author">作者入驻</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">原创网络文学 · 免费在线阅读</span>
+        <h1>在<em>春泥小说网</em>，让每个好故事重新扎根生长</h1>
+        <p>春泥小说网是一家专注原创网络文学的在线阅读平台。我们以玄幻、都市、言情、悬疑、历史等分类为主，提供连载追更、书架收藏、书评互动与作者投稿入口，让读者与作者在同一片土壤里彼此滋养。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入书库精选</a>
+          <a class="btn btn-ghost" href="#author">成为签约作者</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="春泥小说网读者在图书馆书架间浏览原创网络文学书籍" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Library -->
+  <section class="section" id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>书库精选：春泥小说网本期推荐书单</h2>
+        <p>编辑团队从近三周的连载与完本中精选出九部作品，覆盖玄幻、都市、言情、悬疑与历史题材。你可以用分类标签快速筛选，也可以在搜索框输入书名、作者名或关键词，前端会即时给出结果。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索书名、作者或题材关键词" aria-label="搜索春泥小说网书库">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="按分类筛选">
+          <button class="chip is-active" data-cat="all">全部</button>
+          <button class="chip" data-cat="玄幻">玄幻</button>
+          <button class="chip" data-cat="都市">都市</button>
+          <button class="chip" data-cat="言情">言情</button>
+          <button class="chip" data-cat="悬疑">悬疑</button>
+          <button class="chip" data-cat="历史">历史</button>
+        </div>
+      </div>
+
+      <div class="book-list" id="bookList">
+        <article class="book-card" data-cat="玄幻" data-key="九霄归墟 观澜 玄幻 修仙 长篇连载">
+          <div class="book-cover"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" width="700" height="394" alt="玄幻小说《九霄归墟》封面：夜色山峦与星空" loading="lazy"></div>
+          <div class="book-body">
+            <span class="tag">玄幻 · 长篇连载</span>
+            <h3>九霄归墟</h3>
+            <p>少年修士误入归墟秘境，以残破灵脉重铸大道。作者观澜以细腻的世界观铺陈，连载至第 214 章，周更三次。</p>
+            <div class="book-meta">
+              <span>观澜 · 已更新 68 万字</span>
+              <span class="actions">
+                <button class="mini-btn like-btn" data-like="186">赞 186</button>
+                <button class="mini-btn fav-btn">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="都市" data-key="南城旧巷 沈砚 都市 职场 现实">
+          <div class="book-cover"><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" width="700" height="394" alt="都市小说《南城旧巷》封面：傍晚城市街区与灯光" loading="lazy"></div>
+          <div class="book-body">
+            <span class="tag">都市 · 现实向</span>
+            <h3>南城旧巷</h3>
+            <p>一间即将拆迁的旧书店，牵出三代人的城市记忆。沈砚用克制的笔调写职场与亲情，适合慢读。</p>
+            <div class="book-meta">
+              <span>沈砚 · 已更新 41 万字</span>
+              <span class="actions">
+                <button class="mini-btn like-btn" data-like="243">赞 243</button>
+                <button class="mini-btn fav-btn">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="言情" data-key="迟到的春信 白茶 言情 治愈 现代">
+          <div class="book-cover"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=70" width="700" height="394" alt="言情小说《迟到的春信》封面：春日花丛与信纸" loading="lazy"></div>
+          <div class="book-body">
+            <span class="tag">言情 · 治愈系</span>
+            <h3>迟到的春信</h3>
+            <p>一封寄了七年的信，让两个人重新回到同一座小镇。白茶延续温和叙事，本作已完结，共 156 章。</p>
+            <div class="book-meta">
+              <span>白茶 · 完本 52 万字</span>
+              <span class="actions">
+                <button class="mini-btn like-btn" data-like="318">赞 318</button>
+                <button class="mini-btn fav-btn">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="悬疑" data-key="第七盏灯 江浔 悬疑 推理 短篇集">
+          <div class="book-cover"><img src="https://images.unsplash.com/photo-1509909756405-be0199881695?auto=format&fit=crop&w=700&q=70" width="700" height="394" alt="悬疑小说《第七盏灯》封面：夜色中的路灯光晕" loading="lazy"></div>
+          <div class="book-body">
+            <span class="tag">悬疑 · 推理短篇集</span>
+            <h3>第七盏灯</h3>
+            <p>七个独立案件，一条隐秘主线。江浔在每篇结尾都留出推理复核区，读者可在书评区写下自己的答案。</p>
+            <div class="book-meta">
+              <span>江浔 · 已更新 27 万字</span>
+              <span class="actions">
+                <button class="mini-btn like-btn" data-like="154">赞 154</button>
+                <button class="mini-btn fav-btn">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="历史" data-key="河西记事 陆行舟 历史 边塞 群像">
+          <div class="book-cover"><img src="https://images.unsplash.com/photo-1516414447565-b14be0adf13e?auto=format&fit=crop&w=700&q=70" width="700" height="394" alt="历史小说《河西记事》封面：大漠边塞与古道" loading="lazy"></div>
+          <div class="book-body">
+            <span class="tag">历史 · 边塞群像</span>
+            <h3>河西记事</h3>
+            <p>一支商队在河西走廊往返十年，用小人物的选择串起时代变迁。陆行舟查阅大量地理志资料，考据扎实。</p>
+            <div class="book-meta">
+              <span>陆行舟 · 已更新 93 万字</span>
+              <span class="actions">
+                <button class="mini-btn like-btn" data-like="211">赞 211</button>
+                <button class="mini-btn fav-btn">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="玄幻" data-key="石上流年 阿禾 玄幻 东方幻想 少年成长">
+          <div class="book-cover"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" width="700" height="394" alt="玄幻小说《石上流年》封面：晨雾森林与远山" loading="lazy"></div>
+          <div class="book-body">
+            <span class="tag">玄幻 · 东方幻想</span>
+            <h3>石上流年</h3>
+            <p>灵石会说话，古碑记得名字。一篇关于少年与器物相处的温柔玄幻，适合喜欢世界观的读者。</p>
+            <div class="book-meta">
+              <span>阿禾 · 已更新 35 万字</span>
+              <span class="actions">
+                <button class="mini-btn like-btn" data-like="129">赞 129</button>
+                <button class="mini-btn fav-btn">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="都市" data-key="凌晨四点的面馆 顾南 都市 市井 美食">
+          <div class="book-cover"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=70" width="700" height="394" alt="都市小说《凌晨四点的面馆》封面：深夜热气腾腾的面食" loading="lazy"></div>
+          <div class="book-body">
+            <span class="tag">都市 · 市井烟火</span>
+            <h3>凌晨四点的面馆</h3>
+            <p>二十四碗面，二十四位深夜食客。顾南把城市里最普通的夜晚写成一部温暖编年史。</p>
+            <div class="book-meta">
+              <span>顾南 · 完本 38 万字</span>
+              <span class="actions">
+                <button class="mini-btn like-btn" data-like="276">赞 276</button>
+                <button class="mini-btn fav-btn">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="言情" data-key="风向与你 林知夏 言情 青春 校园">
+          <div class="book-cover"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70" width="700" height="394" alt="言情小说《风向与你》封面：海边天空与奔跑的少年" loading="lazy"></div>
+          <div class="book-body">
+            <span class="tag">言情 · 青春校园</span>
+            <h3>风向与你</h3>
+            <p>田径队与文学社的三年时光，从校运会跑道写到毕业送别。林知夏文风清爽，更新稳定。</p>
+            <div class="book-meta">
+              <span>林知夏 · 已更新 29 万字</span>
+              <span class="actions">
+                <button class="mini-btn like-btn" data-like="198">赞 198</button>
+                <button class="mini-btn fav-btn">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="book-card" data-cat="悬疑" data-key="回声档案 纪言 悬疑 心理 档案体">
+          <div class="book-cover"><img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=70" width="700" height="394" alt="悬疑小说《回声档案》封面：旧书桌与泛黄档案" loading="lazy"></div>
+          <div class="book-body">
+            <span class="tag">悬疑 · 心理档案体</span>
+            <h3>回声档案</h3>
+            <p>以心理咨询记录的独特形式推进故事，每一章都是一次回溯。纪言擅长在细节里埋伏笔。</p>
+            <div class="book-meta">
+              <span>纪言 · 已更新 24 万字</span>
+              <span class="actions">
+                <button class="mini-btn like-btn" data-like="167">赞 167</button>
+                <button class="mini-btn fav-btn">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的作品，试试更换关键词或切换分类标签。</p>
+    </div>
+  </section>
+
+  <!-- Rank / stats -->
+  <section class="section" id="rank" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>连载更新与创作生态</h2>
+        <p>春泥小说网坚持每日更新与稳定结算，编辑团队每周复盘书评反馈，帮助作者调整节奏。以下数据反映平台近期的创作与阅读状态。</p>
+      </div>
+
+      <div class="stats" aria-label="平台数据概览">
+        <div><strong>12,600+</strong><span>在架连载作品</span></div>
+        <div><strong>3,400+</strong><span>签约作者</span></div>
+        <div><strong>日均 860 万字</strong><span>平台更新量</span></div>
+        <div><strong>98.2%</strong><span>稿酬按月结清率</span></div>
+      </div>
+
+      <div class="grid grid-3" style="margin-top:1.8rem">
+        <article class="card">
+          <span class="tag">本周热更</span>
+          <h3>《九霄归墟》加更通知</h3>
+          <p>本周三、周五、周日各更新两章，主线进入归墟第三重的宗门试炼。作者观澜在书评区置顶了世界观补遗，解释了灵脉重铸的设定依据。</p>
+        </article>
+        <article class="card">
+          <span class="tag">编辑推荐</span>
+          <h3>现实题材的季节</h3>
+          <p>近两周都市现实类作品阅读量增长明显，《南城旧巷》与《凌晨四点的面馆》双双进入月榜前十，说明平静的生活叙事仍有稳定读者群。</p>
+        </article>
+        <article class="card">
+          <span class="tag">读者反馈</span>
+          <h3>书评区新变化</h3>
+          <p>平台更新了书评排序逻辑，优先展示有具体情节讨论的长评。悬疑类作品的推理复核区参与度最高，《第七盏灯》单章长评已超过四百条。</p>
+        </article>
+        <article class="card">
+          <span class="tag">征文</span>
+          <h3>“春泥计划”冬季征文</h3>
+          <p>面向新作者的短篇征文正在进行，主题围绕“扎根”，要求两万字以上、原创首发。编辑会在稿件中说明核心问题与修改方向。</p>
+        </article>
+        <article class="card">
+          <span class="tag">防刷机制</span>
+          <h3>点赞与收藏公开透明</h3>
+          <p>平台对异常数据做统一清洗，作者后台可查看真实读者活跃曲线。页面上的点赞数会实时变化，点击即可为喜欢的作品加一。</p>
+        </article>
+        <article class="card">
+          <span class="tag">写作工具</span>
+          <h3>章节草稿与定时发布</h3>
+          <p>作者可保存多组草稿、设置定时发布、批量管理卷章结构，并导出章节大纲。工具免费向所有注册作者开放，不额外收费。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>平台故事：为什么叫“春泥”</h2>
+        <p>“落红不是无情物，化作春泥更护花。”我们相信写作者与阅读者之间是一种相互滋养的关系：作者把生活磨成文字，读者把文字读成回忆。春泥小说网的名字，取自这种朴素的循环。</p>
+      </div>
+      <div class="about-grid">
+        <figure style="margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)">
+          <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="春泥小说网编辑团队在书桌前审阅读者来信与连载稿件" loading="lazy">
+        </figure>
+        <div>
+          <p>春泥小说网从一个只有二十位作者的小站起步，最初只有一个书库页面和一条更新公告。当时的想法很简单：让新人作者的第一章被完整读完，让读者能找到愿意长期追更的作品。</p>
+          <p>几年之后，平台形成了三类稳定的内容：一是世界观完整的玄幻与东方幻想长线连载；二是贴近日常的都市现实题材；三是以悬念与人物为中心的悬疑和言情作品。编辑团队分工不只在于审稿，还包括节奏建议、读者反馈整理与专题策划。</p>
+          <ul class="timeline">
+            <li><strong>书库起步</strong><span>上线首批二十部原创连载，确立免费阅读与每日更新机制。</span></li>
+            <li><strong>作者中心</strong><span>推出草稿管理、定时发布与稿酬结算后台，签约流程线上化。</span></li>
+            <li><strong>读者社区</strong><span>开放书评长评专区、推理复核区与书架收藏，互动从章节下延伸到全书。</span></li>
+            <li><strong>春泥计划</strong><span>面向新作者的连载征文，提供编辑一对一辅导与首页推荐资源。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Author -->
+  <section class="section" id="author" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>作者入驻：在春泥小说网开始你的第一部长篇</h2>
+        <p>不论你是写了两年的老手，还是刚攒下三万字的写作者，入驻流程都保持同一套标准：注册账号、提交样章、编辑反馈、签约连载。没有隐藏门槛，也不收取任何费用。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">第一步</span>
+          <h3>注册并创建作品</h3>
+          <p>填写作品名、分类与一句话简介，上传已完成的样章。平台建议样章不少于三章，方便编辑判断叙事节奏与人物基础。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第二步</span>
+          <h3>编辑反馈与修改</h3>
+          <p>编辑通常在一周内给出书面意见，重点集中在开篇钩子、人物动机与章节留白。你可以多次修改后再提交，也可先在同一账号下试写新题材。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第三步</span>
+          <h3>签约与稳定更新</h3>
+          <p>签约后作品进入连载书库，享受首页推荐位与专题策划机会。我们建议保持每周至少三次更新，并在章节末尾与读者保持简短交流。</p>
+        </article>
+      </div>
+      <div style="margin-top:1.6rem;display:flex;gap:.8rem;flex-wrap:wrap">
+        <button class="btn btn-primary" id="authorBtn" type="button">查看作者信息</button>
+        <button class="btn btn-ghost" id="shareBtn" type="button">复制本站链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题：关于春泥小说网的阅读与投稿</h2>
+        <p>以下问题来自读者与作者的常见咨询，点击标题即可展开答案。若仍有疑问，可在任意作品的书评区留言，或使用页面底部的分享入口把问题发给朋友一起讨论。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">在春泥小说网阅读需要付费吗？</button>
+          <div class="faq-a"><p>目前平台书库中的连载与完本作品均可在网页端免费阅读。作者可以通过签约稿酬、征文奖金与专题推荐获得回报，读者不需要为单章付费。若后续出现付费章节，页面会明确标注并提前公告。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何把喜欢的作品加入书架？</button>
+          <div class="faq-a"><p>在书库精选卡片上点击“☆ 收藏”即可切换为“★ 已收藏”，按钮会随状态高亮。收藏记录保存在当前浏览器中，方便你下次继续追更。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">搜索框能搜到哪些内容？</button>
+          <div class="faq-a"><p>搜索框支持书名、作者名与题材关键词匹配，结果在同一屏内即时过滤。它也可以与分类标签组合使用，例如先选“悬疑”，再输入“档案”。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">平台对更新频率有硬性要求吗？</button>
+          <div class="faq-a"><p>没有统一硬性标准，但编辑会依据题材给出建议。长线玄幻适合稳定周更三到四次，短篇悬疑与档案体可以按案件完结的节奏发布。签约前会与作者约定更新档期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">书评区可以提修改建议吗？</button>
+          <div class="faq-a"><p>可以。春泥小说网鼓励具体、有情节依据的讨论，尽量避免空泛评价。作者可自行回复或引用长评，编辑在整理月度反馈时会筛选高价值建议。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>春泥小说网</h3>
+        <p>原创网络文学在线阅读平台，让好故事扎根生长。站内提供玄幻、都市、言情、悬疑、历史等分类，支持书架收藏、书评互动与作者投稿，持续打磨免费在线阅读体验。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#top">首页推荐</a></li>
+          <li><a href="#library">书库精选</a></li>
+          <li><a href="#rank">连载更新</a></li>
+          <li><a href="#story">平台故事</a></li>
+          <li><a href="#author">作者入驻</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门分类</h3>
+        <ul>
+          <li><a href="#library">玄幻修真连载</a></li>
+          <li><a href="#library">都市现实故事</a></li>
+          <li><a href="#library">现代言情治愈</a></li>
+          <li><a href="#library">悬疑推理档案</a></li>
+          <li><a href="#library">历史边塞群像</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 春泥小说网 · 原创网络文学阅读平台</span>
+      <span>内容均为站点推荐示例，版权归各作者所有</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">作者与编辑团队信息</h3>
+    <p>春泥小说网编辑团队现有 12 位专职编辑，分别负责玄幻、都市言情、悬疑历史三条内容线。作者入驻后，一位责任编辑将全程对接，从样章反馈、章节节奏到月度数据复盘提供书面意见。</p>
+    <p>如果你准备投稿，请先阅读站点书库中的同类作品，再在作者中心创建作品并上传三章样章。编辑会在七个工作日内回复，反馈内容可直接在后台查看。</p>
+    <button class="modal-close" type="button" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('is-open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mainNav.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  function setActive(id){
+    navLinks.forEach(function(a){
+      a.classList.toggle('is-active', a.getAttribute('href') === '#' + id);
+    });
+  }
+  var sections = ['top','library','rank','story','author','faq'].map(function(id){
+    return document.getElementById(id);
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ setActive(en.target.id); }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = document.getElementById('chips');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#bookList .book-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var kwOk = !kw || key.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.addEventListener('click', function(e){
+    var chip = e.target.closest('.chip');
+    if(!chip) return;
+    Array.prototype.forEach.call(chips.querySelectorAll('.chip'), function(c){
+      c.classList.remove('is-active');
+    });
+    chip.classList.add('is-active');
+    currentCat = chip.getAttribute('data-cat');
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(!searchInput.value.trim()){
+      showToast('请输入书名、作者或题材关键词');
+    }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞与收藏状态切换 */
+  document.getElementById('bookList').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var base = parseInt(likeBtn.getAttribute('data-like'), 10) || 0;
+      var liked = likeBtn.classList.toggle('is-liked');
+      likeBtn.textContent = liked ? ('已赞 ' + (base + 1)) : ('赞 ' + base);
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var on = favBtn.classList.toggle('is-on');
+      favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已加入书架，可在收藏中继续追更' : '已从书架移除');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('is-open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 作者信息弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    modalMask.classList.add('is-open');
+    document.getElementById('modalClose').focus();
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('is-open');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){ modalMask.classList.remove('is-open'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modalMask.classList.remove('is-open'); }
+  });
+
+  /* 复制链接 Toast */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('春泥小说网链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('is-show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
